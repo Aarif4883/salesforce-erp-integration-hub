@@ -27,6 +27,10 @@ flowchart LR
 - LWC dashboard to view logs and retry failed syncs
 - CI/CD pipeline with GitHub Actions
 
+## Live Mock ERP
+
+https://hub-mock-erp.onrender.com/health
+
 ## Setup Steps
 
 Coming soon.
